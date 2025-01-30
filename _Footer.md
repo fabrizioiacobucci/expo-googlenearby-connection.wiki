@@ -1,0 +1,1 @@
+Copyright © 2025 Fabrizio Iacobucci, [released under MIT License](https://github.com/fabrizioiacobucci/expo-googlenearby-connection/blob/main/LICENSE)
